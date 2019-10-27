@@ -41,6 +41,7 @@
 
 13.springboot集成分布式事务seata
   https://blog.csdn.net/zhangchangbin123/article/details/89310131
+  http://blog.itpub.net/31555607/viewspace-2640669/
 
 14.redis实现分布式锁
   https://github.com/z521598/redis-lock/blob/master/src/main/java/com/redis/lock/sdata/v2/Lock.java
