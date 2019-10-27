@@ -37,6 +37,7 @@
 
 12.分布式配置apollo学习
   https://github.com/ctripcorp/apollo/wiki/Java客户端使用指南
+  https://blog.csdn.net/qq_28497655/article/details/90475264 ---基于apollo配置动态路由
 
 13.springboot集成分布式事务seata
   https://blog.csdn.net/zhangchangbin123/article/details/89310131
@@ -52,3 +53,11 @@
 
 17.gateway拦截请求后获取请求体，然后将请求体数据塞回请求
   https://blog.csdn.net/zhuyu19911016520/article/details/86488547
+
+18.spring使用TransactionalEventListener解决事务未提交读取不到数据
+  https://blog.csdn.net/zhuqiuhui/article/details/89299360
+
+19.skywalking
+  https://blog.csdn.net/smooth00/article/details/96479544 ---配置与调优
+  https://blog.csdn.net/weixin_43315211/article/details/99677072 ---Elasticsearch 配置用户名和密码
+  https://www.cnblogs.com/hellxz/p/logback_skywalking_trace_id.html  ---skywalking全局唯一标识trace-id记录到日志中
