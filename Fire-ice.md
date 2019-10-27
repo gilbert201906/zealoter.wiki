@@ -44,6 +44,7 @@
 
 14.redis实现分布式锁
   https://github.com/z521598/redis-lock/blob/master/src/main/java/com/redis/lock/sdata/v2/Lock.java
+  https://www.cnblogs.com/leeSmall/p/9614601.html ----zookeeper实现分布式锁
 
 15.springboot + mybatis配合aop和注解实现动态数据源切换配置
   https://blog.csdn.net/weixin_38405253/article/details/101440876
