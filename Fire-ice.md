@@ -10,18 +10,45 @@
 
 4.高级sql语句练习
   https://blog.csdn.net/fashion2014/article/details/78826299
+  https://www.cnblogs.com/reaptomorrow-flydream/p/8145610.html
 
+5.锁的获取流程
+  https://blog.csdn.net/mingping1/article/details/82555464
+  https://blog.csdn.net/qq_19734597/article/details/80874972
 
+6.centos下载与安装
+  https://blog.csdn.net/qq_42570879/article/details/82853708
+  https://www.jianshu.com/p/1642e8e1342e
 
+7.linux命令查看和关闭防火墙
+  https://blog.csdn.net/wxyangid/article/details/79611530
 
+8.springboot中各个版本的redis配置问题
+  https://blog.csdn.net/qq_33326449/article/details/80457571
 
+9.mysql的锁机制
+  https://www.cnblogs.com/gaogch/p/11306436.html
 
+10.xshell家庭/学校免费版下载
+  https://www.netsarang.com/zh/thank-you-download/
 
+11.xxl-job快速入门
+  https://www.jianshu.com/p/fa7186bea84b
 
+12.分布式配置apollo学习
+  https://github.com/ctripcorp/apollo/wiki/Java客户端使用指南
 
+13.springboot集成分布式事务seata
+  https://blog.csdn.net/zhangchangbin123/article/details/89310131
 
+14.redis实现分布式锁
+  https://github.com/z521598/redis-lock/blob/master/src/main/java/com/redis/lock/sdata/v2/Lock.java
 
+15.springboot + mybatis配合aop和注解实现动态数据源切换配置
+  https://blog.csdn.net/weixin_38405253/article/details/101440876
 
+16.通过RSA和DES实现网络报文加密加签
+  https://blog.csdn.net/u010355502/article/details/74939104
 
-
-
+17.gateway拦截请求后获取请求体，然后将请求体数据塞回请求
+  https://blog.csdn.net/zhuyu19911016520/article/details/86488547
