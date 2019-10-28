@@ -66,3 +66,6 @@
 
 20.春松客服 IM通讯
   https://github.com/chatopera/cosin
+
+21.google邮箱配置foxmail和使用foxmail
+  https://www.cnblogs.com/cheryshi/p/10287940.html
