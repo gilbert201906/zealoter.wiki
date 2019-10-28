@@ -69,3 +69,6 @@
 
 21.google邮箱配置foxmail和使用foxmail
   https://www.cnblogs.com/cheryshi/p/10287940.html
+
+22.使用Hystrix定制过滤器
+  http://throwable.coding.me/2019/05/25/spring-cloud-gateway-hystrix
