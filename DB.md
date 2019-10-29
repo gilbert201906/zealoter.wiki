@@ -13,4 +13,7 @@
 
     恢复数据：
     mysqlbinlog --no-defaults --stop-position="352" 路径\mysql-bin.000002 |mysql -uroot -p DB名称
+
+    导出binlog日志为文本：
+    mysqlbinlog --base64-output=DECODE-ROWS -v mysql-bin.000435 > 路径/log.txt;
   
