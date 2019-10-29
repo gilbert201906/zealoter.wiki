@@ -10,4 +10,7 @@
   a.确定服务开启了binlog，mysql配置文件配置好log-bin="日志名称"  binlog-format=Row
   b.通过mysqlbinlog工具查看指定目录下的日志
     eg:mysqlbinlog --base64-output=decode-rows -v mysql-bin.000002
+
+    恢复数据：
+    mysqlbinlog --no-defaults --stop-position="352" 路径\mysql-bin.000002 |mysql -uroot -p DB名称
   
