@@ -5,3 +5,8 @@
 
 3.mysql除了asc，desc进行排序，还可以通过ORDER by field 进行自定义排序
   https://blog.csdn.net/u013162322/article/details/80795264
+
+4.mysql通过查看binlog
+  a.确定服务开启了binlog，mysql配置文件配置好log-bin="日志名称"  binlog-format=Row
+  b.通过mysqlbinlog工具查看指定目录下的日志
+  
