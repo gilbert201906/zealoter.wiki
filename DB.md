@@ -1,0 +1,2 @@
+1.DATETIME和TIMESTAMP都可以存储相同的数据类型：时间和日期，精确到秒，然而TIMESTAMP只使用DATETIME一半的存储空间，并且会根据时区变化，
+  具有特殊的自动更新能力，另一方面TIMESTAMP允许的时间范围要小得多
