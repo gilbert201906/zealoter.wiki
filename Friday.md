@@ -17,5 +17,7 @@ bin/kafka-consumer-groups.sh --bootstrap-server kafkaIP:port --describe --group 
 bin/kafka-topics.sh --zookeeper zookeeperIP:port --topic topic名称 --describe
 
 
+
+
 // 查看某个消费者组的消费详情：
 bin/kafka-consumer-groups.sh --bootstrap-server kafkaIP:port--describe --group 消费者组名
